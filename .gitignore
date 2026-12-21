@@ -1,0 +1,10 @@
+# Ignore everything...
+*
+
+# ...except folders, source files and docs
+!*/
+!*.cpp
+!*.h
+!*.md
+!*.pdf
+!.gitignore
