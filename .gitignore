@@ -9,3 +9,4 @@
 !*.pdf
 !.gitignore
 !CMakeLists.txt
+build/
